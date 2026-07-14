@@ -1,0 +1,206 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Design Dashboard UI Layout",
+      "description": "Create a responsive, glassmorphic layout for the main workspace. Integrate HSL color variables for dark mode and color themes.",
+      "status": "done",
+      "priority": "high",
+      "estimatedTime": 4,
+      "createdAt": "2026-07-09T17:32:58.705Z",
+      "updatedAt": "2026-07-10T17:32:58.705Z"
+    },
+    {
+      "id": 2,
+      "title": "Setup Core JSON Database Client",
+      "description": "Build an asynchronous JSON file-based database manager (db.ts) with transactional locking and seed mock data.",
+      "status": "done",
+      "priority": "high",
+      "estimatedTime": 2,
+      "createdAt": "2026-07-10T17:32:58.705Z",
+      "updatedAt": "2026-07-11T17:32:58.705Z"
+    },
+    {
+      "id": 3,
+      "title": "Integrate Pomodoro Focus Timer with Task Selector",
+      "description": "Implement a circular progress countdown SVG timer that logs sessions and links completed intervals to specific Kanban tasks.",
+      "status": "in_progress",
+      "priority": "medium",
+      "estimatedTime": 6,
+      "createdAt": "2026-07-12T17:32:58.705Z",
+      "updatedAt": "2026-07-13T17:32:58.705Z"
+    },
+    {
+      "id": 4,
+      "title": "Build Interactive SVG Charts Component",
+      "description": "Draw responsive line graphs and donut charts purely with React SVG elements. Add hover state highlights and numeric readouts.",
+      "status": "review",
+      "priority": "medium",
+      "estimatedTime": 5,
+      "createdAt": "2026-07-11T17:32:58.705Z",
+      "updatedAt": "2026-07-13T17:32:58.705Z"
+    },
+    {
+      "id": 5,
+      "title": "Write API Endpoints and Error Boundary Middlewares",
+      "description": "Develop backend REST endpoints in App Router style. Cover route types and input validations.",
+      "status": "backlog",
+      "priority": "low",
+      "estimatedTime": 3,
+      "createdAt": "2026-07-13T17:32:58.705Z",
+      "updatedAt": "2026-07-13T17:32:58.705Z"
+    }
+  ],
+  "snippets": [
+    {
+      "id": 1,
+      "title": "React Custom Debounce Hook",
+      "description": "A TypeScript React hook to delay executing a state modification callback until a timeout threshold is exceeded.",
+      "code": "import { useState, useEffect } from 'react';\n\nexport function useDebounce<T>(value: T, delay: number = 500): T {\n  const [debouncedValue, setDebouncedValue] = useState<T>(value);\n\n  useEffect(() => {\n    const handler = setTimeout(() => {\n      setDebouncedValue(value);\n    }, delay);\n\n    return () => {\n      clearTimeout(handler);\n    };\n  }, [value, delay]);\n\n  return debouncedValue;\n}",
+      "language": "typescript",
+      "tags": [
+        "react",
+        "hooks",
+        "performance"
+      ],
+      "createdAt": "2026-07-11T17:32:58.705Z"
+    },
+    {
+      "id": 2,
+      "title": "CSS Glassmorphism Card Style",
+      "description": "Standard frosted glass styling recipe using CSS backdrop filters, border-radii, and linear border gradients.",
+      "code": ".glass-card {\n  background: rgba(255, 255, 255, 0.05);\n  backdrop-filter: blur(12px);\n  -webkit-backdrop-filter: blur(12px);\n  border: 1px solid rgba(255, 255, 255, 0.1);\n  border-radius: 16px;\n  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);\n  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);\n}\n\n.glass-card:hover {\n  background: rgba(255, 255, 255, 0.08);\n  border-color: rgba(255, 255, 255, 0.15);\n  transform: translateY(-4px);\n}",
+      "language": "css",
+      "tags": [
+        "css",
+        "glassmorphism",
+        "design"
+      ],
+      "createdAt": "2026-07-12T17:32:58.705Z"
+    }
+  ],
+  "focusSessions": [
+    {
+      "id": 1,
+      "taskId": 1,
+      "taskTitle": "Design Dashboard UI Layout",
+      "duration": 1500,
+      "completedAt": "2026-07-08T10:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "taskId": 1,
+      "taskTitle": "Design Dashboard UI Layout",
+      "duration": 1500,
+      "completedAt": "2026-07-08T11:15:00.000Z"
+    },
+    {
+      "id": 3,
+      "taskId": 2,
+      "taskTitle": "Setup Core JSON Database Client",
+      "duration": 1500,
+      "completedAt": "2026-07-09T14:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "taskId": 2,
+      "taskTitle": "Setup Core JSON Database Client",
+      "duration": 1500,
+      "completedAt": "2026-07-10T09:45:00.000Z"
+    },
+    {
+      "id": 5,
+      "taskId": null,
+      "taskTitle": null,
+      "duration": 1500,
+      "completedAt": "2026-07-10T16:20:00.000Z"
+    },
+    {
+      "id": 6,
+      "taskId": 3,
+      "taskTitle": "Integrate Pomodoro Focus Timer with Task Selector",
+      "duration": 1500,
+      "completedAt": "2026-07-11T11:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "taskId": 3,
+      "taskTitle": "Integrate Pomodoro Focus Timer with Task Selector",
+      "duration": 1500,
+      "completedAt": "2026-07-12T13:30:00.000Z"
+    },
+    {
+      "id": 8,
+      "taskId": 4,
+      "taskTitle": "Build Interactive SVG Charts Component",
+      "duration": 1500,
+      "completedAt": "2026-07-12T15:10:00.000Z"
+    },
+    {
+      "id": 9,
+      "taskId": 4,
+      "taskTitle": "Build Interactive SVG Charts Component",
+      "duration": 1500,
+      "completedAt": "2026-07-13T10:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "taskId": 4,
+      "taskTitle": "Build Interactive SVG Charts Component",
+      "duration": 1500,
+      "completedAt": "2026-07-13T10:45:00.000Z"
+    },
+    {
+      "id": 11,
+      "taskId": 3,
+      "taskTitle": "Integrate Pomodoro Focus Timer with Task Selector",
+      "duration": 1500,
+      "completedAt": "2026-07-14T09:15:00.000Z"
+    },
+    {
+      "id": 12,
+      "taskId": 3,
+      "taskTitle": "Integrate Pomodoro Focus Timer with Task Selector",
+      "duration": 1500,
+      "completedAt": "2026-07-14T15:45:00.000Z"
+    }
+  ],
+  "activities": [
+    {
+      "id": 1,
+      "type": "task",
+      "description": "Created task \"Design Dashboard UI Layout\"",
+      "createdAt": "2026-07-09T17:32:58.705Z"
+    },
+    {
+      "id": 2,
+      "type": "task",
+      "description": "Marked task \"Design Dashboard UI Layout\" as completed",
+      "createdAt": "2026-07-10T17:32:58.705Z"
+    },
+    {
+      "id": 3,
+      "type": "snippet",
+      "description": "Saved snippet \"React Custom Debounce Hook\"",
+      "createdAt": "2026-07-11T17:32:58.705Z"
+    },
+    {
+      "id": 4,
+      "type": "focus",
+      "description": "Completed a 25m focus session on \"Setup Core JSON Database Client\"",
+      "createdAt": "2026-07-12T17:32:58.705Z"
+    },
+    {
+      "id": 5,
+      "type": "snippet",
+      "description": "Saved snippet \"CSS Glassmorphism Card Style\"",
+      "createdAt": "2026-07-12T17:32:58.705Z"
+    },
+    {
+      "id": 6,
+      "type": "focus",
+      "description": "Completed a 25m focus session on \"Build Interactive SVG Charts Component\"",
+      "createdAt": "2026-07-13T17:32:58.705Z"
+    }
+  ]
+}
